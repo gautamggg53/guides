@@ -75,7 +75,7 @@ You can use two CLI commands to compile your assets:
 - `hanami assets compile` will compile all your assets for production.
 - `hanami assets watch` will watch for changes to your assets and compile the relevant files immediately.
 
-The [`hanami dev` command](/v2.2/cli-commands/dev/) will start `hanami assets watch` by defalt, giving you
+The [`hanami dev` command](/v2.2/cli-commands/dev/) will start `hanami assets watch` by default, giving you automatic recompilation of your assets as they change during development.
 
 See the [assets CLI guide](/v2.2/cli-commands/assets/) for more detail.
 
